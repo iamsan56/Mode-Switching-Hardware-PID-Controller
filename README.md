@@ -10,7 +10,7 @@
 [![Regression](https://img.shields.io/badge/Regression-20%2F20_PASS-brightgreen.svg)](https://github.com)
 
 **Team ID:** Team 8  
-**Team Members:** Palanivel Rajan S (24BEC1005) · Sanjeev D (24BEC1053)  
+**Team Members:** Sanjeev D   Palanivel Rajan S 
 **Date:** 11.10.2026  
 **Target PDK:** 45nm Standard Cell ASIC (GSCLIB045 / NanGate Open Cell Library)  
 **Primary Master Clock:** 50.0 MHz (20.0 ns period)  
